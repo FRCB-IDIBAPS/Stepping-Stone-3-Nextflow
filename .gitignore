@@ -1,0 +1,10 @@
+# Nextflow run files
+work/
+results/
+.nextflow/
+.nextflow.log*
+# Singularity images (too big for git)
+*.img
+*.sif
+bin
+Presentation.pdf
