@@ -8,12 +8,14 @@
 
 # Send it from 2.Pipeline_Development: sbatch rnaseq.sbatch
 
-ml java/17.0.12 nextflow/26.04.6 singularity
+ml java/17.0.12 nextflow/25.10.2 singularity
 
-# true on Nord4 (no internet)
+# true on Nord4 (no internet), in lowercase
 export NXF_OFFLINE="<true-or-false>"
-# the folder .nextflow of the clone: it has Nextflow 26.04.6
+# the folder .nextflow of the clone: it has Nextflow 25.10.4 and 26.04.6
 export NXF_HOME="<path-to>/Stepping-Stone-3-Nextflow/.nextflow"
+# Run with 25.10.4, the version of the laptops (its job log has no links)
+export NXF_VER=25.10.4
 #export NXF_SINGULARITY_LIBRARYDIR="<path-to>/2.Pipeline_Development/Singularity"
 
 # Full process names in the job log (there is no terminal in a job)

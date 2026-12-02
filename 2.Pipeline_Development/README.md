@@ -82,8 +82,8 @@ On Nord4, `rnaseq.sbatch` is a template. Open it and replace every `<...>`:
 |---|---|
 | `<your-group>` (2 times) | your SLURM account (your group) |
 | `<your-qos>` (2 times) | your SLURM qos |
-| `<true-or-false>` | `true` (Nord4 has no internet) |
-| `<path-to>/Stepping-Stone-3-Nextflow/.nextflow` | the folder `.nextflow` of your copy: it already has Nextflow 26.04.6, so Nord4 does not need to download it |
+| `<true-or-false>` | `true`, in lowercase (Nord4 has no internet). With `TRUE`, Nextflow tries to look online and prints `curl: (7) Couldn't connect to server` |
+| `<path-to>/Stepping-Stone-3-Nextflow/.nextflow` | the folder `.nextflow` of your copy: it already has Nextflow 25.10.4, the version that `NXF_VER` chooses, so Nord4 does not need to download it |
 | `<path-to>` | `<your-folder>/Stepping-Stone-3-Nextflow` |
 
 Your group and qos go to the job (`#SBATCH` lines) and to every task (`--account` and `--qos` on the `nextflow` line). The profile `slurm` sets `download_images = false`: the job uses only the images in `Singularity/`, and never tries to download. Then, inside `2.Pipeline_Development`:
