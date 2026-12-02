@@ -12,7 +12,8 @@ ml java/17.0.12 nextflow/26.04.6 singularity
 
 # true on Nord4 (no internet)
 export NXF_OFFLINE="<true-or-false>"
-export NXF_HOME="<path-to-your-.nextflow-folder>"
+# the folder .nextflow of the clone: it has Nextflow 26.04.6
+export NXF_HOME="<path-to>/Stepping-Stone-3-Nextflow/.nextflow"
 #export NXF_SINGULARITY_LIBRARYDIR="<path-to>/2.Pipeline_Development/Singularity"
 
 nextflow run main.nf -profile singularity,slurm -resume --account "<your-group>" --qos "<your-qos>"

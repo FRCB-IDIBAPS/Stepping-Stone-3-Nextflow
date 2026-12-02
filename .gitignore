@@ -1,7 +1,9 @@
 # Nextflow run files
 work/
 results/
-.nextflow/
+**/.nextflow/*
+# except Nextflow itself, for Nord4 (no internet there)
+!/.nextflow/framework/
 .nextflow.log*
 # Singularity images (too big for git)
 *.img

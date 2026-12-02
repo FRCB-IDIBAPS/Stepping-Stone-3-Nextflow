@@ -72,7 +72,7 @@ Nord4 has no internet, so no `git clone` there: copy your clone, with the images
 ```bash
 mkdir ~/nord4
 sshfs -o workaround=rename <username>@n4login1.bsc.es:<your-folder>/ ~/nord4
-rsync -a --no-owner --no-group --exclude work --exclude '.nextflow*' --exclude results \
+rsync -a --no-owner --no-group --exclude work --exclude '.nextflow.log*' --exclude results \
     --exclude 2.Pipeline_Development/containers Stepping-Stone-3-Nextflow ~/nord4/
 ```
 
@@ -83,7 +83,7 @@ On Nord4, `rnaseq.sbatch` is a template. Open it and replace every `<...>`:
 | `<your-group>` (2 times) | your SLURM account (your group) |
 | `<your-qos>` (2 times) | your SLURM qos |
 | `<true-or-false>` | `true` (Nord4 has no internet) |
-| `<path-to-your-.nextflow-folder>` | a folder for the Nextflow files, for example `.nextflow` in your project folder |
+| `<path-to>/Stepping-Stone-3-Nextflow/.nextflow` | the folder `.nextflow` of your copy: it already has Nextflow 26.04.6, so Nord4 does not need to download it |
 | `<path-to>` | `<your-folder>/Stepping-Stone-3-Nextflow` |
 
 Your group and qos go to the job (`#SBATCH` lines) and to every task (`--account` and `--qos` on the `nextflow` line). The profile `slurm` sets `download_images = false`: the job uses only the images in `Singularity/`, and never tries to download. Then, inside `2.Pipeline_Development`:
