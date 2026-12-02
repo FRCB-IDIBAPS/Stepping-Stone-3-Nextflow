@@ -1,0 +1,19 @@
+Bootstrap: docker
+From: mambaorg/micromamba:2.10.0-ubuntu24.04
+
+%labels
+    Tool multiqc
+    Version 1.19
+
+%post
+    export MAMBA_ROOT_PREFIX=/opt/conda
+    micromamba install --yes --name base \
+        --channel conda-forge --channel bioconda \
+        multiqc=1.19 procps-ng
+    micromamba clean --all --yes
+
+%environment
+    export PATH=/opt/conda/bin:$PATH
+
+%test
+    multiqc --version

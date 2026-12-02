@@ -1,0 +1,6 @@
+process	file	url	size_MB
+TRIM_GALORE	trim_galore.sif	https://depot.galaxyproject.org/singularity/trim-galore:2.1.0--h9ee0642_0	8
+FASTQC	fastqc.sif	https://depot.galaxyproject.org/singularity/fastqc:0.12.1--hdfd78af_0	293
+SALMON	salmon.sif	https://depot.galaxyproject.org/singularity/salmon:1.10.3--haf24da9_3	64
+MULTIQC	multiqc.sif	https://depot.galaxyproject.org/singularity/multiqc:1.19--pyhdfd78af_0	165
+DESEQ2	deseq2.sif	https://depot.galaxyproject.org/singularity/bioconductor-deseq2:1.46.0--r44he5774e6_1	494

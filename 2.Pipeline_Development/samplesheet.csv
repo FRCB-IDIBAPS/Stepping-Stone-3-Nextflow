@@ -1,0 +1,4 @@
+sample,fastq_1,fastq_2
+WT_REP1,data/WT_REP1_1.fastq.gz,data/WT_REP1_2.fastq.gz
+WT_REP2,data/WT_REP2_1.fastq.gz,data/WT_REP2_2.fastq.gz
+RAP1_IAA_30M_REP1,data/RAP1_IAA_30M_REP1_1.fastq.gz,data/RAP1_IAA_30M_REP1_2.fastq.gz
