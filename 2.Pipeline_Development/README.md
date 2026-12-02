@@ -67,12 +67,12 @@ Each module uses `Singularity/<tool>.sif` when the file is there. A missing imag
 
 ## 4. On Nord4 (Singularity)
 
-Nord4 has no internet, so no `git clone` there: copy your clone, with the images, from your laptop. On the laptop, mount Nord4 on another folder and copy the clone without the run files. Run `rsync` from the folder that contains `Stepping-Stone-3-Nextflow`. For Nord4, way a (the download) is the safest: those images are the ones tested with Singularity.
+Nord4 has no internet, so no `git clone` there: copy your clone, with the images, from your laptop. On the laptop, mount Nord4 on another folder and copy the clone without the run files. Run `rsync` from the folder that contains `Stepping-Stone-3-Nextflow`. `--no-owner --no-group` keeps Nord4's own user and group: without them, `rsync` tries to give the files your laptop's group and stops with `chgrp ... Permission denied`. For Nord4, way a (the download) is the safest: those images are the ones tested with Singularity.
 
 ```bash
 mkdir ~/nord4
 sshfs -o workaround=rename <username>@n4login1.bsc.es:<your-folder>/ ~/nord4
-rsync -a --exclude work --exclude '.nextflow*' --exclude results Stepping-Stone-3-Nextflow ~/nord4/
+rsync -a --no-owner --no-group --exclude work --exclude '.nextflow*' --exclude results Stepping-Stone-3-Nextflow ~/nord4/
 ```
 
 On Nord4, `rnaseq.sbatch` is a template. Open it and replace every `<...>`:
