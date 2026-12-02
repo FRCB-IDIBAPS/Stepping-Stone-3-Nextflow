@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 1200 680" font-family="Helvetica, Arial, sans-serif">
+  <title>Stepping Stone 3: the two lines of the workshop</title>
+  <rect x="2" y="2" width="1196" height="676" rx="24" fill="#ffffff" stroke="#e2d6ea" stroke-width="4"/>
+
+  <!-- Day 1 line -->
+  <text x="60" y="70" font-size="26" font-weight="700" fill="#662383">Day 1 · Nextflow basics</text>
+  <text x="60" y="98" font-size="17" fill="#6b6b6b">1.Nextflow_Basics · one script per stop</text>
+  <path d="M120 170 H1080" stroke="#662383" stroke-width="16" stroke-linecap="round" fill="none"/>
+  <g fill="#ffffff" stroke="#2b2b2b" stroke-width="6">
+    <circle cx="120" cy="170" r="18"/><circle cx="360" cy="170" r="18"/><circle cx="600" cy="170" r="18"/>
+    <circle cx="840" cy="170" r="18"/><circle cx="1080" cy="170" r="18"/>
+  </g>
+  <g font-size="21" font-weight="700" fill="#2b2b2b" text-anchor="middle">
+    <text x="120" y="222">Hello World</text><text x="360" y="222">Channels</text><text x="600" y="222">Modules</text>
+    <text x="840" y="222">Containers</text><text x="1080" y="222">Config</text>
+  </g>
+  <g font-size="16" fill="#6b6b6b" text-anchor="middle" font-family="Courier New, monospace">
+    <text x="120" y="246">process · workflow</text><text x="360" y="246">channel.fromPath</text><text x="600" y="246">include · collect</text>
+    <text x="840" y="246">container</text><text x="1080" y="246">profiles</text>
+  </g>
+
+  <!-- transfer from Day 1 to Day 2 -->
+  <path d="M1080 188 V280 Q1080 300 1060 300 H56 Q36 300 36 320 V450 Q36 470 56 470 H118" stroke="#b8a3c9" stroke-width="5" stroke-dasharray="4 12" stroke-linecap="round" fill="none"/>
+  <text x="600" y="288" font-size="16" fill="#8a74a0" text-anchor="middle" font-style="italic">the same pieces, with real tools</text>
+
+  <!-- Day 2 line -->
+  <text x="60" y="352" font-size="26" font-weight="700" fill="#1B9E55">Day 2 · A small RNA-seq pipeline</text>
+  <text x="60" y="380" font-size="17" fill="#6b6b6b">2.Pipeline_Development</text>
+  <text x="60" y="650" font-size="17" fill="#6b6b6b">Runs on a laptop (Apptainer) or on Nord4 at the Barcelona Supercomputing Center (Singularity + SLURM)</text>
+  <g stroke-width="16" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M140 490 H360" stroke="#1B9E55"/>
+    <path d="M360 490 Q440 490 470 455 Q500 425 560 425 H700 Q760 425 790 455 Q820 490 880 490" stroke="#1B9E55"/>
+    <path d="M360 490 Q440 490 470 525 Q500 555 560 555 H700 Q760 555 790 525 Q820 490 880 490" stroke="#1E9BE8"/>
+    <path d="M880 490 H1000" stroke="#1B9E55"/>
+  </g>
+  <path d="M640 555 Q700 555 740 585 Q760 605 800 605 H1040" stroke="#D9590B" stroke-width="10" stroke-dasharray="2 18" stroke-linecap="round" fill="none"/>
+  <g fill="#ffffff" stroke="#2b2b2b" stroke-width="6">
+    <circle cx="140" cy="490" r="18"/><circle cx="360" cy="490" r="18"/><circle cx="630" cy="425" r="18"/>
+    <circle cx="630" cy="555" r="18"/><circle cx="880" cy="490" r="18"/>
+  </g>
+  <rect x="984" y="472" width="36" height="36" rx="6" fill="#FFDD06" stroke="#2b2b2b" stroke-width="5"/>
+  <circle cx="1060" cy="605" r="14" fill="#ffffff" stroke="#D9590B" stroke-width="5" stroke-dasharray="4 5"/>
+  <g font-size="20" font-weight="700" fill="#2b2b2b">
+    <text x="140" y="536" text-anchor="middle">samplesheet</text>
+    <text x="360" y="536" text-anchor="middle">TRIM_GALORE</text>
+    <text x="630" y="400" text-anchor="middle">FASTQC</text>
+    <text x="630" y="530" text-anchor="middle">SALMON</text>
+    <text x="880" y="536" text-anchor="middle">MULTIQC</text>
+    <text x="1002" y="460" text-anchor="middle">report</text>
+    <text x="1086" y="612" fill="#D9590B">DESEQ2</text>
+  </g>
+  <g font-size="15" fill="#6b6b6b" font-family="Courier New, monospace">
+    <text x="140" y="560" text-anchor="middle">tuple(sample, reads)</text>
+    <text x="360" y="560" text-anchor="middle">trimmed reads</text>
+    <text x="930" y="592" text-anchor="middle" fill="#D9590B">extra step</text>
+    <text x="880" y="560" text-anchor="middle">mix · collect</text>
+  </g>
+
+  <!-- legend -->
+  <g font-size="15" fill="#4a4a4a">
+    <line x1="760" y1="64" x2="800" y2="64" stroke="#662383" stroke-width="10" stroke-linecap="round"/><text x="812" y="69">Day 1 scripts</text>
+    <line x1="760" y1="92" x2="800" y2="92" stroke="#1B9E55" stroke-width="10" stroke-linecap="round"/><text x="812" y="97">trimmed reads, QC</text>
+    <line x1="980" y1="64" x2="1020" y2="64" stroke="#1E9BE8" stroke-width="10" stroke-linecap="round"/><text x="1032" y="69">quantification</text>
+    <line x1="980" y1="92" x2="1020" y2="92" stroke="#D9590B" stroke-width="8" stroke-dasharray="2 10" stroke-linecap="round"/><text x="1032" y="97">solution only</text>
+  </g>
+</svg>
