@@ -16,4 +16,7 @@ export NXF_OFFLINE="<true-or-false>"
 export NXF_HOME="<path-to>/Stepping-Stone-3-Nextflow/.nextflow"
 #export NXF_SINGULARITY_LIBRARYDIR="<path-to>/2.Pipeline_Development/Singularity"
 
+# One line per task in rnaseq_<jobid>.out (no live table)
+export NXF_ANSI_LOG=false
+
 nextflow run main.nf -profile singularity,slurm -resume --account "<your-group>" --qos "<your-qos>"
